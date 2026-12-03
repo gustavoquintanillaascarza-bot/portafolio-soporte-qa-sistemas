@@ -1,0 +1,28 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*.pyc
+.pytest_cache/
+.mypy_cache/
+
+# Entornos virtuales
+venv/
+.venv/
+env/
+
+# Variables de entorno y secretos
+.env
+.env.*
+!.env.example
+
+# Archivos temporales de Excel y del sistema
+~$*
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
+
+# Bases de datos locales generadas por la aplicación
+*.db
+*.sqlite
+*.sqlite3
